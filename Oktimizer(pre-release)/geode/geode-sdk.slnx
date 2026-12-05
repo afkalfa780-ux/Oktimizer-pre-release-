@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="d8ddac13-2b5c-338d-a0c5-4343af9504eb" DefaultStartup="true">
+		<BuildDependency Project="../bindings/GeodeBindings.vcxproj"/>
+		<BuildDependency Project="../ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="../bindings/GeodeBindings.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="0da3f909-86dd-3a26-8477-4e954e7a933f">
+		<BuildDependency Project="../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../_deps/arc-build/arc.vcxproj"/>
+		<BuildDependency Project="../_deps/asp2-build/asp.vcxproj"/>
+		<BuildDependency Project="../_deps/fmt-build/fmt.vcxproj"/>
+	</Project>
+	<Project Path="INSTALL.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="627e5ea3-b271-31a4-8ffe-af3677534d33">
+		<BuildDependency Project="ALL_BUILD.vcxproj"/>
+		<BuildDependency Project="../ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="../ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="3c2654cd-2dc4-3754-bcc5-5e4a563069e6"/>
+	<Project Path="../_deps/arc-build/arc.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="729f4063-46b9-317b-8874-610edf17fdf2">
+		<BuildDependency Project="../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../_deps/asp2-build/asp.vcxproj"/>
+		<BuildDependency Project="../_deps/fmt-build/fmt.vcxproj"/>
+	</Project>
+	<Project Path="../_deps/asp2-build/asp.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="962154a6-2916-3564-a6af-ed54a6815069">
+		<BuildDependency Project="../ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="../_deps/fmt-build/fmt.vcxproj"/>
+	</Project>
+	<Project Path="../_deps/fmt-build/fmt.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8f74056b-32fc-3e25-bd49-ffefb57161f2">
+		<BuildDependency Project="../ZERO_CHECK.vcxproj"/>
+	</Project>
+</Solution>

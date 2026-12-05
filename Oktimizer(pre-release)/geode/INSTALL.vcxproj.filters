@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Keylife\Videos\oktimizer\Oktimizer\build\CMakeFiles\5c8c38cf9b04aeebd1c6cff9c8da7e18\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C43CA5BA-250D-3B95-90F0-5B8D2647EF59}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
